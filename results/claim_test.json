@@ -1,0 +1,23 @@
+{
+  "claim": "Localized visual prompting should help more on small or cluttered targets than on large, already-salient targets.",
+  "raw_vs_blur_reverse_mask_by_size": {
+    "large": {
+      "bbox": 1.0,
+      "blur_reverse_mask": 0.5,
+      "none": 1.0,
+      "point": 1.0
+    },
+    "medium": {
+      "bbox": 0.5,
+      "blur_reverse_mask": 1.0,
+      "none": 1.0,
+      "point": 1.0
+    },
+    "small": {
+      "bbox": 0.0,
+      "blur_reverse_mask": 1.0,
+      "none": 0.5,
+      "point": 1.0
+    }
+  }
+}

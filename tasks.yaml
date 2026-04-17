@@ -1,0 +1,63 @@
+experiment_name: visual_prompting_assignment2
+base_url: https://api.vveai.com/v1
+models:
+  - chatgpt-4o-latest
+  - Qwen2.5-VL-32B-Instruct
+prompt_types:
+  - none
+  - point
+  - bbox
+  - blur_reverse_mask
+system_prompt: |
+  You are helping with a visual grounding experiment for a vision-language model.
+  The image may include a visual cue such as a red point, a red bounding box,
+  or a sharp region with the rest of the image blurred.
+  Use the cue if it is present.
+  Reply with one short noun phrase only.
+question: |
+  What object is being referred to by the visual cue? Reply with a short noun phrase only.
+tasks:
+  - id: t1_condiment_packets
+    image_path: /data/YueChang/Clio/cubicle/images/rgb_120.jpg
+    target_label: condiment packets
+    aliases:
+      - condiment packets
+      - condiment packet
+      - sauce packets
+      - sauce packet
+      - ketchup packets
+      - ketchup packet
+      - red packets
+      - condiment sachets
+      - sachets
+    size_class: small
+    scene_note: small red packets on a cluttered desk
+    point: [463, 397]
+    bbox: [359, 335, 563, 479]
+  - id: t2_red_plate
+    image_path: /data/YueChang/Clio/cubicle/images/rgb_240.jpg
+    target_label: red plate
+    aliases:
+      - red plate
+      - plate
+      - dish
+      - red dish
+      - platter
+    size_class: medium
+    scene_note: one red plate among mugs, bottles, and tools
+    point: [345, 144]
+    bbox: [230, 86, 458, 210]
+  - id: t3_blue_recycling_bin
+    image_path: /data/YueChang/Clio/cubicle/images/rgb_320.jpg
+    target_label: blue recycling bin
+    aliases:
+      - blue recycling bin
+      - recycling bin
+      - blue bin
+      - blue trash bin
+      - blue trash can
+      - blue garbage bin
+    size_class: large
+    scene_note: one large blue bin under the desk
+    point: [445, 370]
+    bbox: [380, 255, 525, 475]

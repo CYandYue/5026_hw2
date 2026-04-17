@@ -1,0 +1,13 @@
+task_id,prompt_type,correct
+t1_condiment_packets,bbox,0.0
+t1_condiment_packets,blur_reverse_mask,1.0
+t1_condiment_packets,none,0.5
+t1_condiment_packets,point,1.0
+t2_red_plate,bbox,0.5
+t2_red_plate,blur_reverse_mask,1.0
+t2_red_plate,none,1.0
+t2_red_plate,point,1.0
+t3_blue_recycling_bin,bbox,1.0
+t3_blue_recycling_bin,blur_reverse_mask,0.5
+t3_blue_recycling_bin,none,1.0
+t3_blue_recycling_bin,point,1.0

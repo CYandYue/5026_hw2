@@ -1,0 +1,9 @@
+model,prompt_type,correct
+Qwen2.5-VL-32B-Instruct,bbox,0.6666666666666666
+Qwen2.5-VL-32B-Instruct,blur_reverse_mask,0.6666666666666666
+Qwen2.5-VL-32B-Instruct,none,0.6666666666666666
+Qwen2.5-VL-32B-Instruct,point,1.0
+chatgpt-4o-latest,bbox,0.3333333333333333
+chatgpt-4o-latest,blur_reverse_mask,1.0
+chatgpt-4o-latest,none,1.0
+chatgpt-4o-latest,point,1.0
